@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <h1 id="header"></h1>
+
+    <script src="src/script.js"></script>
+    <script src="src/ejercicio2.js"></script>
+    <script src="src/ejercicio3.js"></script>
+    <script src="src/ejercicio4.js"></script>
+    <script src="src/ejercicio5.js"></script>
+  </body>
+</html>
+
+ejercicio1
+let numUsuario = prompt('Ingrese numero del 1 al 10');
+
+console.log(numUsuario + 'Es: ' + typeof numUsuario);
+console.log(parseInt(numUsuario));
+
+if (parseInt(numUsuario) <= 10) {
+  console.log('Numero dentro del rango del 1 al 10');
+} else {
+  console.log('Numero fuera de rango');
+}
+
+
+ejercicio2
+const edad = 20;
+const bebida = edad >= 20 ? 'CocaCola' : 'Jugo';
+console.log('Es una bebida');
+
+
+ejercicio3
+
+let fruta = prompt('Escriba una fruta');
+
+switch (fruta) {
+  case 'Naranjas':
+    console.log('El km vale 100');
+    break;
+  case 'Manzana':
+    console.log('El km vale 100');
+    break;
+  case 'Mango':
+    console.log('El km vale 100');
+    break;
+  case 'Platano':
+    console.log('El km vale 100');
+    break;
+  default:
+    console.log('Lo lamento, pero por el momento no tenemos de ' + expr + '.');
+    break;
+}
+
+
+ejercicio4
+let numero = 0;
+while (numero <= 10) {
+  console.log(numero);
+  numero++;
+}
+console.log('FIN: ' + numero);
+
+
+ejercicio5
+let resultado = '';
+let i = 0;
+
+do {
+  i = i + 1;
+  resultado = resultado + i;
+} while (i < 5);
+console.log(result);
+
+
+

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enviar datos con AJAX</title>
+  </head>
+  <body>
+    <form action="">
+      <input type="text" id="nombre" placeholder="Ingrese su nombre" />
+      <button onclick="enviarDatos()">Enviar</button>
+      <div id="respuesta"></div>
+    </form>
+
+    <script>
+      function enviarDatos(e) {
+        e.preventDefault();
+        let xhr = new XMLHttpRequest();
+
+        //esta es una demostracion del envvio de datos por post
+        //por lo tanto no es funcional a menos se ejecute en un servidor apache
+        xhr.open("POST", "ejemplo2.php", true);
+        xhr.setRequestHeader(
+          "Content-Type",
+          "application/x-www-form-urlencoded"
+        );
+        xhr.onreadystatechange = function () {
+          if (xhr.readyState == 4 && xhr.status == 200) {
+            document.getElementById("respuesta").innerHTML = xhr.responseText;
+          }
+        };
+        let nombre = document.getElementById("nombre").value;
+        xhr.send("nombre=" + nombre);
+      }
+    </script>
+  </body>
+</html>
